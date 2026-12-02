@@ -3,7 +3,8 @@
 [![Collaborated with Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
 [![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishek1033ubuntu)
-[![Sponsor](https://img.shields.io/badge/Support-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)
+[![Sponsor](https://img.shields.io/badge/Support-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24741201-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24741201)  
 
 **Author:** Abhishek Singh (Independent Researcher — No Organizational Affiliation)  
 **GitHub:** [Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu) | **ORCID:** [0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)  
