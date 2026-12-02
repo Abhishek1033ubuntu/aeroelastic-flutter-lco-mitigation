@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Aeroelastic Flutter & Limit-Cycle Oscillations (LCO) Mitigation in High-Aspect-Ratio Structures"
+message: "If you use this simulation suite or technical case study in your research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+version: 1.0.0
+date-released: 2026-12-02
+license: "Apache-2.0"
+repository-code: "https://github.com/Abhishek1033ubuntu/aeroelastic-flutter-lco-mitigation"
+url: "https://github.com/Abhishek1033ubuntu/aeroelastic-flutter-lco-mitigation"
+abstract: >-
+  Computational investigation and passive mitigation architecture for non-linear
+  transonic aeroelastic flutter and limit-cycle oscillations (LCO) in a
+  high-aspect-ratio (AR=16) lifting surface, combining Class-Shape Transformation
+  (CST) aerodynamic tailoring, anisotropic ultra-high-modulus composite
+  bend-twist wash-out, bounded non-uniform Fibonacci internal ribbing, and
+  high-Z leading-edge inertial mass balancing.
+keywords:
+  - aeroelasticity
+  - flutter
+  - limit-cycle-oscillations
+  - transonic-aerodynamics
+  - composite-structures
+  - structural-dynamics
+  - high-aspect-ratio-wing
+  - passive-damping
+  - aerospace-engineering
